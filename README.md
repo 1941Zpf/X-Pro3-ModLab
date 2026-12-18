@@ -1,4 +1,4 @@
-<h1 align="center">X-Pro3-Lab</h1>
+<h1 align="center">X-Pro3-ModLab</h1>
 
 <p align="center">
   <strong>Multi-Aspect Photography on the FUJIFILM X-Pro3</strong>
