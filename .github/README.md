@@ -41,9 +41,7 @@ Assign **Aspect Ratio** to the front or rear command dial. Turning the dial chan
 
 ## Film simulations
 
-**R0.2 fixes the rear submonitor preview.** Highlight NOSTALGIC Neg. (NN) or REALA ACE (RA) to see its image before pressing OK. Pressing BACK restores the previous selection.
-
-Both outputs include this fix. The owner tested the firmware update on an X-Pro3. The SD build passed offline checks and has yet to be tested on the camera.
+The two additional film simulations are NOSTALGIC Neg. (NN) and REALA ACE (RA).
 
 ## How to generate files
 
