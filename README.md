@@ -10,6 +10,23 @@
   <a href="#user-content-zh-cn"><img alt="简体中文" height="30" src="https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-007867?style=for-the-badge"></a>
 </p>
 
+<table align="center">
+  <tr>
+    <td width="33%" align="center">
+      <a href="assets/xpan-menu.jpg"><img src="assets/xpan-menu.jpg" width="100%" alt="Xpan(65:24) selected at L, 6240 × 2304"></a><br>
+      <strong>Image size</strong><br><sub>图像尺寸</sub>
+    </td>
+    <td width="33%" align="center">
+      <a href="assets/xpan-lcd.jpg"><img src="assets/xpan-lcd.jpg" width="100%" alt="Xpan(65:24) live view on the rear LCD"></a><br>
+      <strong>LCD preview</strong><br><sub>LCD 实时预览</sub>
+    </td>
+    <td width="33%" align="center">
+      <a href="assets/xpan-ovf.jpg"><img src="assets/xpan-ovf.jpg" width="100%" alt="Xpan(65:24) frame lines in the optical viewfinder"></a><br>
+      <strong>OVF frame lines</strong><br><sub>光学取景器框线</sub>
+    </td>
+  </tr>
+</table>
+
 <details name="readme-language" open>
 <summary><strong>Project overview</strong></summary>
 
