@@ -1,4 +1,4 @@
-<h1 align="center">FujiHack_X-Pro3</h1>
+<h1 align="center">X-Pro3-Lab</h1>
 
 <p align="center">
   <strong>Multi-Aspect Photography on the FUJIFILM X-Pro3</strong>
