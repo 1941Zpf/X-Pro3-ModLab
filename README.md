@@ -18,7 +18,7 @@
 <table align="center">
   <tr>
     <td width="33%" align="center">
-      <a href="assets/xpan-menu.jpg"><img src="assets/xpan-menu.jpg" width="100%" alt="Xpan(65:24) selected at L, 6240 × 2304"></a><br>
+      <a href="assets/aspect-ratio-menu.jpg"><img src="assets/aspect-ratio-menu.jpg" width="100%" alt="All seven aspect ratios at size L, with 3:2 selected"></a><br>
       <strong>Image size</strong><br><sub>图像尺寸</sub>
     </td>
     <td width="33%" align="center">
