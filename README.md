@@ -62,6 +62,17 @@ We are refining NOSTALGIC Neg. (NN) and REALA ACE (RA).
 **Planned release**  
 Once optimization is complete, we will share a conversion tool for community use and discussion.
 
+### Installation and important precautions
+
+Before installation, update your X-Pro3 to **firmware version 2.00** using the official FUJIFILM update.
+
+Check your menu settings, including the aspect ratio, command dial assignments, and film simulation. For each added feature in use, select an option supported by the original firmware.
+
+| Installation method | When to switch back | If any added feature is still active |
+| :--- | :--- | :--- |
+| SD card boot | Before every shutdown | **Do not turn off the camera.** |
+| Firmware update | Before reinstalling the original firmware | **Do not reinstall the original firmware.** |
+
 </details>
 
 <details name="readme-language">
@@ -84,6 +95,17 @@ NOSTALGIC Neg.（NN）和 REALA ACE（RA）仍在优化中。
 
 **发布计划**  
 优化完成后将提供转换工具，供大家使用与交流。
+
+### 安装说明与重要提醒
+
+安装前，请使用富士官方固件将 X-Pro3 机身更新至 **2.00** 版。
+
+请检查画幅比例、拨轮功能、胶片模拟等菜单设置。凡是选用了新增功能的项目，都请切回原厂固件支持的选项。
+
+| 使用方式 | 何时切回原厂选项 | 仍有新增功能启用时 |
+| :--- | :--- | :--- |
+| SD 卡启动 | 每次关机前 | **请勿关机。** |
+| 固件更新 | 刷回原厂固件前 | **请勿刷回原厂固件。** |
 
 </details>
 
