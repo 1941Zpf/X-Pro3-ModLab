@@ -1,39 +1,54 @@
-<div align="center">
+<h1 align="center">FujiHack_X-Pro3</h1>
 
-# X-Pro3 Aspect
+<p align="center">
+  FUJIFILM X-Pro3 &nbsp;·&nbsp; Still Photography
+</p>
 
-**从方寸到宽幅，转动拨轮，换一种构图。**
+<details name="readme-language" open>
+<summary><strong>English</strong></summary>
 
-仅供学习、研究与交流 · **支持富士官方正版固件**
+### Aspect ratios
 
-</div>
+This project adds four aspect ratios to each image size and retains all three original ratios.
 
----
+| Image sizes | Original ratios | Additional ratios |
+| :--- | :--- | :--- |
+| L · M · S | 3:2 · 16:9 · 1:1 | **65:24 · 5:4 · 7:6 · 4:3** |
+
+### Command dial control
+
+Assign **Aspect Ratio** to the front or rear command dial to switch ratios without changing the selected image size.
+
+### Film simulations
+
+**NOSTALGIC Neg.** (NN) and **REALA ACE** (RA) are still being optimized.
+
+</details>
+
+<details name="readme-language">
+<summary><strong>简体中文</strong></summary>
 
 ### 画幅比例
 
-保留原有的 **3:2、16:9、1:1**，在 L、M、S 每档下新增四种画幅。
+L、M、S 每档均保留三种原厂比例，新增四种比例，共七种可选。
 
-| 新增画幅 | 构图灵感 |
-| :---: | :--- |
-| **65:24** | 沿着地平线，铺开一整段街景。 |
-| **5:4** | 拍一张环境人像，给人物身旁留些空间。 |
-| **7:6** | 接近方形，适合把视线收在画面中央。 |
-| **4:3** | 比 3:2 更紧凑，适合日常随拍。 |
+| 图像尺寸 | 原厂比例 | 新增比例 |
+| :--- | :--- | :--- |
+| L · M · S | 3:2 · 16:9 · 1:1 | **65:24 · 5:4 · 7:6 · 4:3** |
 
-### 拨轮切换
+### 指令拨轮
 
-在指令拨盘设置中，将「画幅比例」分配给前拨轮或后拨轮。取景时直接转动拨轮即可切换比例，**当前的 L、M、S 尺寸档位保持不变**。
+在指令拨盘设置中，可将「**画幅比例**」分配给前拨轮或后拨轮。转动拨轮只切换比例，保留当前尺寸档位。
 
 ### 胶片模拟
 
-**NOSTALGIC Neg.**（NN）与 **REALA ACE**（RA）仍在优化中。
+**NOSTALGIC Neg.**（NN）和 **REALA ACE**（RA）仍在优化中。
+
+</details>
 
 ---
 
-<div align="center">
-
-本仓库仅展示个人研究进展，不提供固件、修改文件或下载资源。<br>
-请通过 <a href="https://www.fujifilm-x.com/global/support/download/firmware/cameras/x-pro3/">富士官方网站</a> 获取 X-Pro3 正版固件。
-
-</div>
+<p align="center">
+  <sub>For educational use, research, and discussion only. We support the use of genuine FUJIFILM firmware.</sub><br>
+  <sub>仅供学习、研究与交流。支持使用富士官方正版固件。</sub>
+</p>
