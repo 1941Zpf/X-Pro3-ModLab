@@ -10,7 +10,7 @@
 
 </div>
 
-**下载 X-Pro3 固件转换工具 R1**　[GitHub 版 ZIP](https://github.com/1941Zpf/X-Pro3-ModLab/raw/refs/heads/main/converter/X-Pro3-Converter-R1.zip) · [Gitee 版 ZIP](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/main/converter/X-Pro3-Converter-R1.zip) · [中文使用说明](converter/使用说明.txt) · [SHA-256](converter/SHA256SUMS)
+**下载 X-Pro3 固件转换工具 R0.1**　[GitHub 版 ZIP](https://github.com/1941Zpf/X-Pro3-ModLab/raw/refs/heads/main/converter/X-Pro3-Converter-R0.1.zip) · [Gitee 版 ZIP](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/main/converter/X-Pro3-Converter-R0.1.zip) · [中文使用说明](converter/使用说明.txt) · [SHA-256](converter/SHA256SUMS)
 
 > **项目声明**
 >
@@ -45,17 +45,17 @@ NOSTALGIC Neg.（NN）和 REALA ACE（RA）仍在优化中。
 
 ## 如何生成文件
 
-1. 下载上方任一 ZIP，完整解压后用桌面版 Chrome 或 Edge 打开 `X-Pro3-Converter-R1.html`。也可单独下载[离线网页](converter/X-Pro3-Converter-R1.html)后在本地打开。无需安装程序、联网或连接相机。
+1. 下载上方任一 ZIP，完整解压后用桌面版 Chrome 或 Edge 打开 `X-Pro3-Converter-R0.1.html`。也可单独下载[离线网页](converter/X-Pro3-Converter-R0.1.html)后在本地打开。无需安装程序、联网或连接相机。
 2. 拖入原厂 `FWUP0021.DAT`。网页会核对文件大小和 SHA-256。即使机身显示 2.00，也请按实际安装记录区分原厂与改版。
 3. 选择下表中的一种方式，点击生成，校验通过后点击「保存 ZIP」。工具只在电脑上生成文件，不格式化或写入存储卡。
 4. 解压新生成的 ZIP，先阅读 `使用说明.txt`。备份卡内资料，使用空白卡。仅复制 `card-root` **里面的文件**到卡根目录，保留文件名。不要混用两个包。完成后安全弹出卡。
 
 | 输出方式 | 写入卡根目录的文件 | 适用情况 |
 | --- | --- | --- |
-| R1 · SD 卡启动 | `ffinit.bin` 与 `ffboot.bin` | 仅在原厂 2.00 机身上验证，关机前请切回原厂选项 |
-| R1 · 机身固件更新 | `FWUP0021.DAT` | 改写机身固件，实测正常关机重启后保留胶片模拟、拨轮分配和画幅比例 |
+| R0.1 · SD 卡启动 | `ffinit.bin` 与 `ffboot.bin` | 仅在原厂 2.00 机身上验证，关机前请切回原厂选项 |
+| R0.1 · 机身固件更新 | `FWUP0021.DAT` | 改写机身固件，实测正常关机重启后保留胶片模拟、拨轮分配和画幅比例 |
 
-**请先了解风险。** 这是非官方工具，仓库不提供整份固件或启动文件。文件校验无法排除数据丢失、无法开机或永久损坏。请阅读[富士关于非官方修改的说明](https://www.fujifilm-x.com/en-my/news/important-notice-regarding-software-modification-tools/)。已安装 R1 机身固件的相机无需再次更新或使用启动卡。
+**请先了解风险。** 这是非官方工具，仓库不提供整份固件或启动文件。文件校验无法排除数据丢失、无法开机或永久损坏。请阅读[富士关于非官方修改的说明](https://www.fujifilm-x.com/en-my/news/important-notice-regarding-software-modification-tools/)。已安装 R0.1 机身固件的相机无需再次更新或使用启动卡。
 
 ### 使用 SD 卡启动
 
@@ -69,13 +69,13 @@ NOSTALGIC Neg.（NN）和 REALA ACE（RA）仍在优化中。
 
 ### 通过固件更新安装
 
-**安装 R1 机身固件后，正常关机不影响新增设置。** 下次开机会保留胶片模拟、拨轮分配和画幅比例，无需在关机前切回原厂选项。
+**安装 R0.1 机身固件后，正常关机不影响新增设置。** 下次开机会保留胶片模拟、拨轮分配和画幅比例，无需在关机前切回原厂选项。
 
 1. 先将新增设置恢复为原厂选项。备好充满电的电池，卡根目录只放本次生成的 `FWUP0021.DAT`。
 2. 关机并断开 USB，将更新卡插入卡槽 1。按住 **DISP/BACK** 开机，按 **MENU/OK** 并选择 **BODY**（机身）。若型号不符或机身拒绝更新，请停止。
 3. **更新期间切勿断电、开盖、取卡或取出电池。** 按屏幕提示等待完成，再关机、取卡、正常开机。
 
-**安装 R1 机身固件后，请勿通过 SD 卡启动其他程序。如需使用其他开发者的固件或 SD 卡启动文件，请先刷回富士官方 2.00 固件。**
+**安装 R0.1 机身固件后，请勿通过 SD 卡启动其他程序。如需使用其他开发者的固件或 SD 卡启动文件，请先刷回富士官方 2.00 固件。**
 
 **刷回原厂固件前**，请先在机内将所有新增设置切回原厂选项。若仍有新增功能启用，请勿刷回。
 

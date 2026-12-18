@@ -10,7 +10,7 @@
 
 </div>
 
-**Download X-Pro3 Firmware Converter R1**　[GitHub ZIP](https://github.com/1941Zpf/X-Pro3-ModLab/raw/refs/heads/main/converter/X-Pro3-Converter-R1.zip) · [Gitee ZIP](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/main/converter/X-Pro3-Converter-R1.zip) · [SHA-256](../converter/SHA256SUMS)
+**Download X-Pro3 Firmware Converter R0.1**　[GitHub ZIP](https://github.com/1941Zpf/X-Pro3-ModLab/raw/refs/heads/main/converter/X-Pro3-Converter-R0.1.zip) · [Gitee ZIP](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/main/converter/X-Pro3-Converter-R0.1.zip) · [SHA-256](../converter/SHA256SUMS)
 
 > **Project statement**
 >
@@ -45,17 +45,17 @@ We are refining NOSTALGIC Neg. (NN) and REALA ACE (RA).
 
 ## How to generate files
 
-1. Download either ZIP above. Extract it and open `X-Pro3-Converter-R1.html` locally in desktop Chrome or Edge on macOS or Windows. You can also download the [single HTML file](../converter/X-Pro3-Converter-R1.html). Conversion runs offline without a camera connection.
+1. Download either ZIP above. Extract it and open `X-Pro3-Converter-R0.1.html` locally in desktop Chrome or Edge on macOS or Windows. You can also download the [single HTML file](../converter/X-Pro3-Converter-R0.1.html). Conversion runs offline without a camera connection.
 2. Select the original `FWUP0021.DAT`. The tool verifies its size and SHA-256 digest. The official and modified versions can both display 2.00 on the camera. Check your installation history first.
 3. Select one option below, click **生成** (Generate), then **保存 ZIP** (Save ZIP) after verification. The tool does not format or write to a card.
 4. Extract the generated ZIP. It includes a Chinese guide and checksums. Back up the card first. Copy only the **contents** of `card-root` to the root of a blank card. Keep the original filenames, never combine the packages, and eject the card safely.
 
 | Option | Files at the card root | Use |
 | --- | --- | --- |
-| SD 卡启动 · R1 | `ffinit.bin` and `ffboot.bin` | Tested on stock 2.00 only. Restore original settings before each shutdown |
-| 机身固件更新 · R1 | `FWUP0021.DAT` | Rewrites the camera firmware. The owner confirmed that film simulation, dial assignments, and aspect ratio survived a normal restart |
+| SD 卡启动 · R0.1 | `ffinit.bin` and `ffboot.bin` | Tested on stock 2.00 only. Restore original settings before each shutdown |
+| 机身固件更新 · R0.1 | `FWUP0021.DAT` | Rewrites the camera firmware. The owner confirmed that film simulation, dial assignments, and aspect ratio survived a normal restart |
 
-**Read the risks before proceeding.** This unofficial tool ships without complete firmware or boot files. File verification cannot rule out data loss, failure to start, or permanent damage. See [FUJIFILM’s notice about software modifications](https://www.fujifilm-x.com/en-my/news/important-notice-regarding-software-modification-tools/). If the R1 camera firmware is already installed, you do not need to reinstall it or boot from an SD card.
+**Read the risks before proceeding.** This unofficial tool ships without complete firmware or boot files. File verification cannot rule out data loss, failure to start, or permanent damage. See [FUJIFILM’s notice about software modifications](https://www.fujifilm-x.com/en-my/news/important-notice-regarding-software-modification-tools/). If the R0.1 camera firmware is already installed, you do not need to reinstall it or boot from an SD card.
 
 ### Booting from an SD card
 
@@ -69,13 +69,13 @@ Check the menu **before every shutdown**. If any added feature is still active, 
 
 ### Installing via a firmware update
 
-**Once the R1 firmware is installed, you can turn the camera off normally.** The camera keeps your film simulation, command dial assignments, and aspect ratio the next time you turn it on. You can leave these settings active between sessions.
+**Once the R0.1 firmware is installed, you can turn the camera off normally.** The camera keeps your film simulation, command dial assignments, and aspect ratio the next time you turn it on. You can leave these settings active between sessions.
 
 1. Restore any added settings to original options. Use a fully charged battery. Put only the generated `FWUP0021.DAT` at the root of the update card.
 2. Turn the camera off and disconnect USB. Insert the update card into slot 1. Hold **DISP/BACK** while turning the camera on. Press **MENU/OK** and choose **BODY**. Stop if the model is wrong or the camera rejects the update.
 3. **Never turn off the camera, open covers, or remove the battery or card during the update.** Wait for the completion message, follow the prompts, turn the camera off, remove the card, and start normally.
 
-**While the R1 firmware is installed, do not boot other programs from an SD card.** Before using firmware or SD boot files from another developer, reinstall the official FUJIFILM X-Pro3 firmware version 2.00.
+**While the R0.1 firmware is installed, do not boot other programs from an SD card.** Before using firmware or SD boot files from another developer, reinstall the official FUJIFILM X-Pro3 firmware version 2.00.
 
 **Before reinstalling the original firmware**, switch all added settings back to original options in the camera menu. Do not start the restore while any added feature is active.
 
