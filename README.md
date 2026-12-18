@@ -10,6 +10,10 @@
 
 </div>
 
+**下载离线转换工具**　[GitHub 版 ZIP](https://github.com/1941Zpf/X-Pro3-ModLab/raw/refs/heads/main/converter/X-Pro3-Converter.zip) · [Gitee 版 ZIP](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/main/converter/X-Pro3-Converter.zip) · [中文使用说明](converter/使用说明.txt) · [SHA-256](converter/SHA256SUMS)
+
+本转换工具仅供研究、学习与交流，支持使用富士原版固件。仅适用于 **FUJIFILM X-Pro3 原厂 2.00**。请自行从[富士官网下载原厂固件](https://www.fujifilm-x.com/global/support/download/firmware/cameras/x-pro3/)。
+
 ## 画幅比例与取景框线
 
 保留原厂的 **3:2、16:9、1:1**，新增 **Xpan(65:24)、5:4、7:6、4:3**。
@@ -35,23 +39,39 @@
 
 NOSTALGIC Neg.（NN）和 REALA ACE（RA）仍在优化中。
 
-## 发布计划
+## 如何生成文件
 
-优化完成后将提供转换工具，供大家使用与交流。
+1. 下载上方任一 ZIP，完整解压后用桌面版 Chrome 或 Edge 打开 `X-Pro3-Converter.html`。也可单独下载[离线网页](converter/X-Pro3-Converter.html)后在本地打开。无需安装程序、联网或连接相机。
+2. 拖入原厂 `FWUP0021.DAT`。网页会核对文件大小和 SHA-256。即使机身显示 2.00，也请按实际安装记录区分原厂与改版。
+3. 选择下表中的一种方式，点击生成，校验通过后点击「保存 ZIP」。工具只在电脑上生成文件，不格式化或写入存储卡。
+4. 解压新生成的 ZIP，先阅读 `使用说明.txt`。备份卡内资料，使用空白卡。仅复制 `card-root` **里面的文件**到卡根目录，保留文件名。不要混用两个包。完成后安全弹出卡。
 
-## 安装说明与重要提醒
+| 输出方式 | 写入卡根目录的文件 | 适用情况 |
+| --- | --- | --- |
+| R550 · SD 卡启动 | `ffinit.bin` 与 `ffboot.bin` | 原厂 2.00 机身临时使用，未验证装入 R550-C2 后再从卡启动 |
+| R550-C2 · 机身固件更新 | `FWUP0021.DAT` | 改写机身固件，实测正常关机重启后保留胶片模拟、拨轮分配和画幅比例 |
 
-安装前，请使用富士官方固件将 X-Pro3 机身更新至 **2.00** 版。
-
-以下两种情况都需要先把菜单设置切回原厂固件支持的选项。例如，使用 Xpan(65:24) 时，请切回 **3:2、16:9 或 1:1**。如果拨轮指定了「画幅比例」，或胶片模拟选用了 NN、RA，也请改回原厂选项。
+**请先了解风险。** 这是非官方工具，仓库不提供整份固件或启动文件。文件校验无法排除数据丢失、无法开机或永久损坏。请阅读[富士关于非官方修改的说明](https://www.fujifilm-x.com/en-my/news/important-notice-regarding-software-modification-tools/)。已安装 R550-C2 的机身无需再次更新或使用启动卡。
 
 ### 使用 SD 卡启动
+
+1. 仅用于原厂 2.00 机身。使用空白 FAT32 卡，按上表放好两个 BIN 文件。
+2. **SD 启动需要拔插电池冷启动。** 等写入完成后关机、断开 USB。[确认完全关机后再取出电池](https://fujifilm-dsc.com/en-int/manual/x-pro3/first_step/insert_battery/index.html)，将启动卡插入卡槽 1，装回电池并关好舱盖。
+3. 同时按住 **Fn1** 和**后拨轮**（向里按下），电源拨到 **ON** 即松开两键。不要按 DISP/BACK。
+
+> 注：Fn1 按键位于机身顶部右上角（从相机背面看）。可对照[机身部件图中的 A](https://fujifilm-dsc.com/en-int/manual/x-pro3/about_this_camera/parts/index.html)。
 
 **每次关机前**都要检查菜单。若仍有新增功能启用，请先切回原厂选项，再关机。
 
 ### 通过固件更新安装
 
+1. 先将新增设置恢复为原厂选项。备好充满电的电池，卡根目录只放本次生成的 `FWUP0021.DAT`。
+2. 关机并断开 USB，将更新卡插入卡槽 1。按住 **DISP/BACK** 开机，按 **MENU/OK** 并选择 **BODY**（机身）。若型号不符或机身拒绝更新，请停止。
+3. **更新期间切勿断电、开盖、取卡或取出电池。** 按屏幕提示等待完成，再关机、取卡、正常开机。原厂按键操作可参阅[富士更新说明](https://www.fujifilm-x.com/global/support/download/procedure-x-interchangeable/)。
+
 **刷回原厂固件前**，请先在机内将所有新增设置切回原厂选项。若仍有新增功能启用，请勿刷回。
+
+恢复时，请把照片画幅切回 **3:2、16:9 或 1:1**。分别检查照片和视频的胶片模拟，把 NN、RA 改回原厂选项。检查前拨轮 1、2、3 和后拨轮，把「画幅比例」改回原厂功能。刷回前请正常关机重开并核对。尚未验证从 R550-C2 刷回原厂。
 
 ---
 
