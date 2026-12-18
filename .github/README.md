@@ -10,9 +10,9 @@
 
 </div>
 
-**Download the offline converter**　[GitHub ZIP](https://github.com/1941Zpf/X-Pro3-ModLab/raw/refs/heads/main/converter/X-Pro3-Converter.zip) · [Gitee ZIP](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/main/converter/X-Pro3-Converter.zip) · [SHA-256](../converter/SHA256SUMS)
+**Download X-Pro3 Firmware Converter R1**　[GitHub ZIP](https://github.com/1941Zpf/X-Pro3-ModLab/raw/refs/heads/main/converter/X-Pro3-Converter-R1.zip) · [Gitee ZIP](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/main/converter/X-Pro3-Converter-R1.zip) · [SHA-256](../converter/SHA256SUMS)
 
-For research, learning, and discussion only. We support genuine FUJIFILM firmware. The converter accepts only the [original FUJIFILM X-Pro3 2.00 update](https://www.fujifilm-x.com/global/support/download/firmware/cameras/x-pro3/). The interface and bundled text guides are in Chinese. English instructions follow below.
+For research, learning, and discussion only. We support genuine FUJIFILM firmware. The converter accepts only the original FUJIFILM X-Pro3 2.00 update. The interface and bundled text guides are in Chinese. English instructions follow below.
 
 ## Aspect ratios and framing
 
@@ -41,17 +41,17 @@ We are refining NOSTALGIC Neg. (NN) and REALA ACE (RA).
 
 ## How to generate files
 
-1. Download either ZIP above. Extract it and open `X-Pro3-Converter.html` locally in desktop Chrome or Edge on macOS or Windows. You can also download the [single HTML file](../converter/X-Pro3-Converter.html). Conversion runs offline without a camera connection.
+1. Download either ZIP above. Extract it and open `X-Pro3-Converter-R1.html` locally in desktop Chrome or Edge on macOS or Windows. You can also download the [single HTML file](../converter/X-Pro3-Converter-R1.html). Conversion runs offline without a camera connection.
 2. Select the original `FWUP0021.DAT`. The tool verifies its size and SHA-256 digest. The official and modified versions can both display 2.00 on the camera. Check your installation history first.
 3. Select one option below, click **生成** (Generate), then **保存 ZIP** (Save ZIP) after verification. The tool does not format or write to a card.
 4. Extract the generated ZIP. It includes a Chinese guide and checksums. Back up the card first. Copy only the **contents** of `card-root` to the root of a blank card. Keep the original filenames, never combine the packages, and eject the card safely.
 
 | Option | Files at the card root | Use |
 | --- | --- | --- |
-| SD 卡启动 · R550 | `ffinit.bin` and `ffboot.bin` | Temporary use on stock 2.00. SD boot on R550-C2 has not been verified |
-| 机身固件更新 · R550-C2 | `FWUP0021.DAT` | Rewrites the camera firmware. The owner confirmed that film simulation, dial assignments, and aspect ratio survived a normal restart |
+| SD 卡启动 · R1 | `ffinit.bin` and `ffboot.bin` | Tested on stock 2.00 only. Restore original settings before each shutdown |
+| 机身固件更新 · R1 | `FWUP0021.DAT` | Rewrites the camera firmware. The owner confirmed that film simulation, dial assignments, and aspect ratio survived a normal restart |
 
-**Read the risks before proceeding.** This unofficial tool ships without complete firmware or boot files. File verification cannot rule out data loss, failure to start, or permanent damage. See [FUJIFILM’s notice about software modifications](https://www.fujifilm-x.com/en-my/news/important-notice-regarding-software-modification-tools/). If R550-C2 is already installed, you do not need to reinstall it or boot from an SD card.
+**Read the risks before proceeding.** This unofficial tool ships without complete firmware or boot files. File verification cannot rule out data loss, failure to start, or permanent damage. See [FUJIFILM’s notice about software modifications](https://www.fujifilm-x.com/en-my/news/important-notice-regarding-software-modification-tools/). If the R1 camera firmware is already installed, you do not need to reinstall it or boot from an SD card.
 
 ### Booting from an SD card
 
@@ -59,19 +59,21 @@ We are refining NOSTALGIC Neg. (NN) and REALA ACE (RA).
 2. **SD boot requires a cold start with the battery removed and reinserted.** Wait for writes to finish, turn the camera off, and disconnect USB. [Wait until the camera is fully off before removing the battery](https://fujifilm-dsc.com/en-int/manual/x-pro3/first_step/insert_battery/index.html). Insert the card into slot 1, reinstall the battery, and close the covers.
 3. Hold **Fn1** and press the **rear command dial** inward. Turn the power switch to **ON** and immediately release both controls. Do not press DISP/BACK.
 
-> **Fn1** is on the top plate at the upper right as you look at the back of the camera. See [item A in the camera diagram](https://fujifilm-dsc.com/en-int/manual/x-pro3/about_this_camera/parts/index.html).
+> **Fn1** is on the top plate at the upper right as you look at the back of the camera.
 
 Check the menu **before every shutdown**. If any added feature is still active, switch back to an original option before turning off the camera.
 
 ### Installing via a firmware update
 
+**Once the R1 firmware is installed, you can turn the camera off normally.** The camera keeps your film simulation, command dial assignments, and aspect ratio the next time you turn it on. You can leave these settings active between sessions.
+
 1. Restore any added settings to original options. Use a fully charged battery. Put only the generated `FWUP0021.DAT` at the root of the update card.
 2. Turn the camera off and disconnect USB. Insert the update card into slot 1. Hold **DISP/BACK** while turning the camera on. Press **MENU/OK** and choose **BODY**. Stop if the model is wrong or the camera rejects the update.
-3. **Never turn off the camera, open covers, or remove the battery or card during the update.** Wait for the completion message, follow the prompts, turn the camera off, remove the card, and start normally. See [FUJIFILM’s update procedure](https://www.fujifilm-x.com/global/support/download/procedure-x-interchangeable/) for the standard controls.
+3. **Never turn off the camera, open covers, or remove the battery or card during the update.** Wait for the completion message, follow the prompts, turn the camera off, remove the card, and start normally.
 
 **Before reinstalling the original firmware**, switch all added settings back to original options in the camera menu. Do not start the restore while any added feature is active.
 
-Select **3:2, 16:9, or 1:1**, replace NN or RA in both still and movie settings, and check all three front dial assignments and the rear dial for Aspect Ratio. Restore each to a stock option. Restart normally and check again before reinstalling original firmware. Reverting from R550-C2 has not been verified.
+Select **3:2, 16:9, or 1:1**, replace NN or RA in both still and movie settings, and check all three front dial assignments and the rear dial for Aspect Ratio. Restore each to a stock option. Restart normally and check again before reinstalling original firmware.
 
 ---
 
