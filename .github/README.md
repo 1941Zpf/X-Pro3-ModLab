@@ -75,6 +75,8 @@ Check the menu **before every shutdown**. If any added feature is still active, 
 2. Turn the camera off and disconnect USB. Insert the update card into slot 1. Hold **DISP/BACK** while turning the camera on. Press **MENU/OK** and choose **BODY**. Stop if the model is wrong or the camera rejects the update.
 3. **Never turn off the camera, open covers, or remove the battery or card during the update.** Wait for the completion message, follow the prompts, turn the camera off, remove the card, and start normally.
 
+**While the R1 firmware is installed, do not boot other programs from an SD card.** Before using firmware or SD boot files from another developer, reinstall the official FUJIFILM X-Pro3 firmware version 2.00.
+
 **Before reinstalling the original firmware**, switch all added settings back to original options in the camera menu. Do not start the restore while any added feature is active.
 
 Select **3:2, 16:9, or 1:1**, replace NN or RA in both still and movie settings, and check all three front dial assignments and the rear dial for Aspect Ratio. Restore each to a stock option. Restart normally and check again before reinstalling original firmware.
