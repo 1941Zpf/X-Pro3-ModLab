@@ -38,8 +38,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/1941Zpf/X-Pro3-Lab/raw/refs/heads/main/assets/aspect-ratio-dial.mp4"><img src="assets/dial-preview.webp" width="480" alt="The live view changes aspect ratio as the X-Pro3 command dial turns"></a><br>
-  <a href="https://github.com/1941Zpf/X-Pro3-Lab/raw/refs/heads/main/assets/aspect-ratio-dial.mp4">Full video with sound · 完整有声视频</a> <sub>MP4 · 9.8 s</sub>
+  <img src="assets/dial-preview.webp" width="480" alt="The live view changes aspect ratio as the X-Pro3 command dial turns">
 </p>
 
 <details name="readme-language" open>
