@@ -12,7 +12,11 @@
 
 **下载 X-Pro3 固件转换工具 R1**　[GitHub 版 ZIP](https://github.com/1941Zpf/X-Pro3-ModLab/raw/refs/heads/main/converter/X-Pro3-Converter-R1.zip) · [Gitee 版 ZIP](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/main/converter/X-Pro3-Converter-R1.zip) · [中文使用说明](converter/使用说明.txt) · [SHA-256](converter/SHA256SUMS)
 
-本转换工具仅供研究、学习与交流，支持使用富士原版固件。仅适用于 **FUJIFILM X-Pro3 原厂 2.00**。
+> **项目声明**
+>
+> 本项目不直接提供官方固件或修改版固件，仅提供转换工具，供研究、学习与交流使用。本项目不以任何盈利为目的。
+
+我们支持使用富士原版固件。转换工具仅适用于 **FUJIFILM X-Pro3 原厂 2.00**。
 
 ## 画幅比例与取景框线
 

@@ -12,7 +12,11 @@
 
 **Download X-Pro3 Firmware Converter R1**　[GitHub ZIP](https://github.com/1941Zpf/X-Pro3-ModLab/raw/refs/heads/main/converter/X-Pro3-Converter-R1.zip) · [Gitee ZIP](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/main/converter/X-Pro3-Converter-R1.zip) · [SHA-256](../converter/SHA256SUMS)
 
-For research, learning, and discussion only. We support genuine FUJIFILM firmware. The converter accepts only the original FUJIFILM X-Pro3 2.00 update. The interface and bundled text guides are in Chinese. English instructions follow below.
+> **Project statement**
+>
+> This project does not distribute official or modified firmware. We provide only the conversion tool for research, learning, and discussion. The project is run without any intent to make a profit.
+
+We support genuine FUJIFILM firmware. The converter accepts only the original FUJIFILM X-Pro3 2.00 update. The interface and bundled text guides are in Chinese. English instructions follow below.
 
 ## Aspect ratios and framing
 
