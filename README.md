@@ -1,48 +1,58 @@
 <h1 align="center">FujiHack_X-Pro3</h1>
 
 <p align="center">
-  FUJIFILM X-Pro3 &nbsp;·&nbsp; Still Photography
+  <strong>Multi-Aspect Photography on the FUJIFILM X-Pro3</strong>
+</p>
+
+<p align="center">
+  <a href="#user-content-english"><img alt="English" height="30" src="https://img.shields.io/badge/English-22272E?style=for-the-badge"></a>
+  &nbsp;
+  <a href="#user-content-zh-cn"><img alt="简体中文" height="30" src="https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-007867?style=for-the-badge"></a>
 </p>
 
 <details name="readme-language" open>
-<summary><strong>English</strong></summary>
+<summary><strong>Project overview</strong></summary>
 
-### Aspect ratios
+<a id="english"></a>
 
-This project adds four aspect ratios to each image size and retains all three original ratios.
+All seven aspect ratios are available at **L, M, and S**. The LCD and electronic viewfinder (EVF) preview the selected crop. The optical viewfinder (OVF) displays the corresponding frame lines.
 
-| Image sizes | Original ratios | Additional ratios |
-| :--- | :--- | :--- |
-| L · M · S | 3:2 · 16:9 · 1:1 | **65:24 · 5:4 · 7:6 · 4:3** |
+| Type | Aspect ratios | LCD | EVF | OVF frame lines |
+| :--- | :--- | :---: | :---: | :---: |
+| Original | 3:2 · 16:9 · 1:1 | ✓ | ✓ | ✓ |
+| Added | **Xpan(65:24) · 5:4 · 7:6 · 4:3** | ✓ | ✓ | ✓ |
 
-### Command dial control
+**Command dials**  
+Assign **Aspect Ratio** to the front or rear command dial to switch ratios without changing the image size.
 
-Assign **Aspect Ratio** to the front or rear command dial to switch ratios without changing the selected image size.
+**Film simulations**  
+We are refining NOSTALGIC Neg. (NN) and REALA ACE (RA).
 
-### Film simulations
-
-**NOSTALGIC Neg.** (NN) and **REALA ACE** (RA) are still being optimized.
+**Planned release**  
+Once optimization is complete, we will share a conversion tool for community use and discussion.
 
 </details>
 
 <details name="readme-language">
-<summary><strong>简体中文</strong></summary>
+<summary><strong>项目概览</strong></summary>
 
-### 画幅比例
+<a id="zh-cn"></a>
 
-L、M、S 每档均保留三种原厂比例，新增四种比例，共七种可选。
+**L、M、S** 每档均支持全部七种画幅比例。LCD 和电子取景器（EVF）实时预览所选画幅，光学取景器（OVF）显示对应的取景框线。
 
-| 图像尺寸 | 原厂比例 | 新增比例 |
-| :--- | :--- | :--- |
-| L · M · S | 3:2 · 16:9 · 1:1 | **65:24 · 5:4 · 7:6 · 4:3** |
+| 类型 | 画幅比例 | LCD | EVF | OVF 框线 |
+| :--- | :--- | :---: | :---: | :---: |
+| 原厂 | 3:2 · 16:9 · 1:1 | ✓ | ✓ | ✓ |
+| 新增 | **Xpan(65:24) · 5:4 · 7:6 · 4:3** | ✓ | ✓ | ✓ |
 
-### 指令拨轮
+**指令拨轮**  
+可将「画幅比例」分配给前拨轮或后拨轮。转动拨轮只切换比例，保留当前尺寸档位。
 
-在指令拨盘设置中，可将「**画幅比例**」分配给前拨轮或后拨轮。转动拨轮只切换比例，保留当前尺寸档位。
+**胶片模拟**  
+NOSTALGIC Neg.（NN）和 REALA ACE（RA）仍在优化中。
 
-### 胶片模拟
-
-**NOSTALGIC Neg.**（NN）和 **REALA ACE**（RA）仍在优化中。
+**发布计划**  
+优化完成后将提供转换工具，供大家使用与交流。
 
 </details>
 
