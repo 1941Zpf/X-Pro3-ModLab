@@ -10,6 +10,11 @@
   <a href="#user-content-zh-cn"><img alt="简体中文" height="30" src="https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-007867?style=for-the-badge"></a>
 </p>
 
+<p align="center">
+  <strong>Added aspect ratios and frame lines</strong><br>
+  <sub>新增画幅比例与取景框线 · Xpan(65:24)</sub>
+</p>
+
 <table align="center">
   <tr>
     <td width="33%" align="center">
@@ -26,6 +31,16 @@
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <strong>Switching aspect ratios with the command dial</strong><br>
+  <sub>拨轮切换画幅比例</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/1941Zpf/X-Pro3-Lab/raw/refs/heads/main/assets/aspect-ratio-dial.mp4"><img src="assets/dial-preview.webp" width="480" alt="The live view changes aspect ratio as the X-Pro3 command dial turns"></a><br>
+  <a href="https://github.com/1941Zpf/X-Pro3-Lab/raw/refs/heads/main/assets/aspect-ratio-dial.mp4">Full video with sound · 完整有声视频</a> <sub>MP4 · 9.8 s</sub>
+</p>
 
 <details name="readme-language" open>
 <summary><strong>Project overview</strong></summary>
