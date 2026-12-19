@@ -74,8 +74,6 @@ The two additional film simulations are NOSTALGIC Neg. (NN) and REALA ACE (RA). 
 3. Extract the new ZIP, read the instructions and back up your card. Copy only the **contents** of `card-root` to the root of a blank card. Keep the original filenames, never combine packages, and eject the card safely.
 
 > **Risk of permanent damage.** Original and modified versions can both show 2.00. Check your installation history. Unofficial modifications may cause data loss, failure to start or permanent damage. See [FUJIFILM’s notice](https://www.fujifilm-x.com/en-my/news/important-notice-regarding-software-modification-tools/).
->
-> Offline checks identified a possible problem in the R0.2 camera update. Inserting a battery with the power switch off may leave the sub monitor dark and prevent startup. D0.1 corrects this path.
 
 ### R0.2 · SD boot
 
