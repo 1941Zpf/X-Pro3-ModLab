@@ -1,0 +1,4 @@
+interface:
+  display_name: "X-Pro3 D0.1 · 胶片系统开发"
+  short_description: "复现双系统选择、手动过片、计数、拍摄事务和关机恢复流程"
+  default_prompt: "用 $xpro3-d01 检查一卷 36 张的拍摄与过片事件，分析重启后的状态。"

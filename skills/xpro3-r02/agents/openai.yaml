@@ -1,0 +1,4 @@
+interface:
+  display_name: "X-Pro3 R0.2 · 多画幅开发"
+  short_description: "复现画幅、拨轮与胶片模拟的开发流程，核对照片与模式切换"
+  default_prompt: "用 $xpro3-r02 复现画幅菜单到成片的开发过程，并为我的相机制定移植测试。"

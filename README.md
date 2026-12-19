@@ -21,7 +21,9 @@
 
 [GitHub 发行版](https://github.com/1941Zpf/X-Pro3-ModLab/releases) · [Gitee 发行版](https://gitee.com/Zpf1941/X-Pro3-ModLab/releases) · [文件校验值](converter/SHA256SUMS)
 
-> 本项目仅提供转换交流工具，供研究、学习与交流，不以任何盈利为目的。不直接提供官方固件或修改版固件。
+[R0.2 多画幅](skills/xpro3-r02/SKILL.md)（[下载 ZIP](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/main/skills/packages/xpro3-r02.zip)）和 [D0.1 胶片系统](skills/xpro3-d01/SKILL.md)（[下载 ZIP](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/main/skills/packages/xpro3-d01.zip)）两份开发 Skill 的源码已公开，供大家学习、交流和研究。
+
+> 本项目提供转换交流工具与开发 Skill，仅供研究、学习与交流，不以任何盈利为目的。不直接提供官方固件或修改版固件。
 
 ## D0.1 · 一卷 36 张
 
