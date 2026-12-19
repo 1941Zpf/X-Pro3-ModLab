@@ -10,20 +10,21 @@
 
 </div>
 
-## Choose a Conversion & Exchange Tool
+> **Unofficial research project · Read before use**
+>
+> This free project is for personal study, research and discussion only. We support genuine FUJIFILM firmware and recommend it for everyday photography. **We advise against long-term use of modified firmware, relying on it for paid or irreplaceable shoots, or using this project for profit.**
+>
+> Modifications can corrupt photos and videos, erase data, prevent startup or recovery, permanently damage the camera and affect warranty or repair service. **Back up your files first. Do not install if you cannot accept the risk of losing data or the camera.**
 
-| Version | Shooting experience | Output | Downloads |
-| --- | --- | --- | --- |
-| **D0.1** | Choose NORMAL or FILM at startup. Shoot 36 frames per roll. | Camera update only | [GitHub ZIP](https://github.com/1941Zpf/X-Pro3-ModLab/releases/download/D0.1/X-Pro3-Converter-D0.1.zip) · [Gitee ZIP](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/D0.1/converter/X-Pro3-Converter-D0.1.zip) · [中文说明](../converter/D0.1-使用说明.txt) |
-| **R0.2** | Everyday controls with extra aspect ratios, film simulations and dial assignments | SD boot or camera update | [GitHub ZIP](https://github.com/1941Zpf/X-Pro3-ModLab/releases/download/D0.1/X-Pro3-Converter-R0.2.zip) · [Gitee ZIP](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/D0.1/converter/X-Pro3-Converter-R0.2.zip) · [中文说明](../converter/R0.2-使用说明.txt) |
+## Versions and repository files
 
-Both tools require your own **original FUJIFILM X-Pro3 2.00** file, `FWUP0021.DAT`. Use either tool independently. D0.1 requires no prior R0.2 installation. Never feed one tool’s output into the other. The interface and bundled guides are in Chinese.
+**D0.1 · Film system** — Choose NORMAL or FILM at startup and shoot 36 frames per roll. Camera update only. [Tool ZIP](../converter/X-Pro3-Converter-D0.1.zip) · [Guide in Chinese](../converter/D0.1-使用说明.txt)
 
-[GitHub Releases](https://github.com/1941Zpf/X-Pro3-ModLab/releases) · [Gitee Releases](https://gitee.com/Zpf1941/X-Pro3-ModLab/releases) · [SHA-256](../converter/SHA256SUMS)
+**R0.2 · Aspect ratios** — Keep the usual controls with additional aspect ratios, film simulations and dial assignments. Supports SD boot or a camera update. [Tool ZIP](../converter/X-Pro3-Converter-R0.2.zip) · [Guide in Chinese](../converter/R0.2-使用说明.txt)
 
-The [R0.2 multi-aspect Skill](../skills/xpro3-r02/SKILL.md) ([ZIP](https://raw.githubusercontent.com/1941Zpf/X-Pro3-ModLab/refs/heads/main/skills/packages/xpro3-r02.zip)) and [D0.1 film system Skill](../skills/xpro3-d01/SKILL.md) ([ZIP](https://raw.githubusercontent.com/1941Zpf/X-Pro3-ModLab/refs/heads/main/skills/packages/xpro3-d01.zip)) provide source code and Chinese guides for **noncommercial learning, research and exchange only. Commercial use is prohibited.**
+The [`converter/`](../converter/) directory contains both tools, the [full instructions](../converter/使用说明.txt) and [SHA-256 checksums](../converter/SHA256SUMS). The interface and bundled guides are in Chinese. Obtain your own authorized copy of the **original FUJIFILM X-Pro3 2.00** file, `FWUP0021.DAT`, from an official source. Choose one version. D0.1 needs no prior R0.2 installation. Never combine packages or use one tool’s output as the other’s input.
 
-> This noncommercial project provides the Conversion & Exchange Tools (转换交流工具) and development Skills for research, learning and discussion. We do not distribute official or modified firmware.
+The [R0.2 multi-aspect Skill](../skills/xpro3-r02/SKILL.md) and [D0.1 film system Skill](../skills/xpro3-d01/SKILL.md) include source code and Chinese guides. [ZIP archives](../skills/packages/) are in the repository. **Commercial use of either Skill is prohibited.**
 
 ## D0.1 · A roll of 36 frames
 
@@ -75,7 +76,7 @@ The two additional film simulations are NOSTALGIC Neg. (NN) and REALA ACE (RA). 
 2. Select the original `FWUP0021.DAT` and let the tool verify its size and SHA-256. For R0.2, choose one output. Click **生成** (generate), then **保存 ZIP** (save ZIP). No camera connection or upload is required.
 3. Extract the new ZIP, read the instructions and back up your card. Copy only the **contents** of `card-root` to the root of a blank card. Keep the original filenames, never combine packages, and eject the card safely.
 
-> **Risk of permanent damage.** Original and modified versions can both show 2.00. Check your installation history. Unofficial modifications may cause data loss, failure to start or permanent damage. See [FUJIFILM’s notice](https://www.fujifilm-x.com/en-my/news/important-notice-regarding-software-modification-tools/).
+> **Check your installation history first.** Both stock and modified firmware may display 2.00. A matching checksum verifies file integrity only. It cannot establish compatibility, safety or recoverability. Stop if you are unsure what is installed or if a check fails. Read [FUJIFILM’s notice on modification tools](https://www.fujifilm-x.com/en-my/news/important-notice-regarding-software-modification-tools/).
 
 ### R0.2 · SD boot
 
@@ -98,3 +99,10 @@ Film simulation, dial assignments and aspect ratio persist after normal shutdown
 **While either camera update is installed, do not boot programs from an SD card.** Reinstall official X-Pro3 2.00 before using another developer’s firmware or SD boot files.
 
 **Before reinstalling official firmware**, enter NORMAL if using D0.1. Select an original aspect ratio (3:2, 16:9 or 1:1). Replace NN and RA in both still and movie settings, and restore original functions for all three front dial assignments and the rear dial. Restart normally to check. **Do not restore while any added feature is active.**
+
+## Use and rights
+
+- **Independent project.** X-Pro3-ModLab has no affiliation or partnership with FUJIFILM or its affiliates. They have not authorized, certified or endorsed this project. The repository distributes neither official firmware nor complete modified firmware. Locally generated files are unofficial modifications that FUJIFILM has not verified.
+- **Noncommercial use.** Please do not sell the tools, charge for access or installation, bundle them with products for sale, or use them to promote commercial services. The development Skills have separate [R0.2](../skills/xpro3-r02/LICENSE) and [D0.1](../skills/xpro3-d01/LICENSE) licenses.
+- **Third-party rights.** Trademarks, product names and other materials belong to their respective owners. Follow applicable laws and software licenses. Access to this project grants no rights to third-party firmware, artwork or other materials. Please do not redistribute generated firmware or boot files without permission.
+- **Risks and reporting.** The project is provided as is, with no guarantee of long-term stability, future compatibility or recovery. If something goes wrong, avoid repeated attempts, record the version and steps, and seek professional repair advice if needed. Report issues or rights concerns through the repository’s Issues page. Keep firmware, serial numbers and personal information out of public reports. This notice does not exclude any liability imposed by law.

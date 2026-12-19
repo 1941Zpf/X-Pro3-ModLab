@@ -10,20 +10,21 @@
 
 </div>
 
-## 选择你的转换交流工具
+> **非官方研究项目 · 使用前请先阅读**
+>
+> 本项目免费，仅供个人学习、研究与交流。我们支持使用富士正版固件，建议日常拍摄保留原厂系统。**不建议长期使用改版，也不建议用于商业拍摄、重要拍摄或任何牟利活动。**
+>
+> 非官方修改可能导致照片或视频损坏、数据丢失、无法开机、无法恢复原厂或机身永久损坏，也可能影响保修与维修服务。**请先备份数据。若无法承担设备损坏或资料丢失的损失，请勿安装。**
 
-| 版本 | 适合怎样拍 | 可生成 | 下载与说明 |
-| --- | --- | --- | --- |
-| **D0.1** | 开机选择普通系统或胶片系统，体验一卷 36 张 | 仅机身更新包 | [GitHub ZIP](https://github.com/1941Zpf/X-Pro3-ModLab/releases/download/D0.1/X-Pro3-Converter-D0.1.zip) · [Gitee ZIP](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/D0.1/converter/X-Pro3-Converter-D0.1.zip) · [说明](converter/D0.1-使用说明.txt) |
-| **R0.2** | 保留日常操作，增加画幅、胶片模拟和拨轮设置 | SD 启动包或机身更新包 | [GitHub ZIP](https://github.com/1941Zpf/X-Pro3-ModLab/releases/download/D0.1/X-Pro3-Converter-R0.2.zip) · [Gitee ZIP](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/D0.1/converter/X-Pro3-Converter-R0.2.zip) · [说明](converter/R0.2-使用说明.txt) |
+## 版本与仓库文件
 
-两个版本独立使用，均需自备 **FUJIFILM X-Pro3 原厂 2.00** 的 `FWUP0021.DAT`。选一个下载即可，无需先装 R0.2，也不能把一个版本的输出交给另一个工具。
+**D0.1 · 胶片系统**　开机可选 NORMAL 或 FILM，每卷 36 张。仅支持机身更新。[工具包](converter/X-Pro3-Converter-D0.1.zip) · [使用说明](converter/D0.1-使用说明.txt)
 
-[GitHub 发行版](https://github.com/1941Zpf/X-Pro3-ModLab/releases) · [Gitee 发行版](https://gitee.com/Zpf1941/X-Pro3-ModLab/releases) · [文件校验值](converter/SHA256SUMS)
+**R0.2 · 多画幅**　保留常规操作，增加画幅、胶片模拟和拨轮设置。支持 SD 启动或机身更新。[工具包](converter/X-Pro3-Converter-R0.2.zip) · [使用说明](converter/R0.2-使用说明.txt)
 
-[R0.2 多画幅](skills/xpro3-r02/SKILL.md)（[下载 ZIP](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/main/skills/packages/xpro3-r02.zip)）和 [D0.1 胶片系统](skills/xpro3-d01/SKILL.md)（[下载 ZIP](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/main/skills/packages/xpro3-d01.zip)）两份开发 Skill 已公开源码，**仅限非商业学习、研究和交流，禁止商用**。
+工具、[完整说明](converter/使用说明.txt)和 [SHA-256 校验值](converter/SHA256SUMS) 均在仓库的 [`converter/`](converter/) 目录。请通过官方渠道合法取得 **FUJIFILM X-Pro3 原厂 2.00** 的 `FWUP0021.DAT`。两版独立，选择其一即可。无需先装 R0.2，请勿叠加转换或混用文件。
 
-> 本项目提供转换交流工具与开发 Skill，仅供研究、学习与交流，不以任何盈利为目的。不直接提供官方固件或修改版固件。
+开发资料见 [R0.2 多画幅](skills/xpro3-r02/SKILL.md) 和 [D0.1 胶片系统](skills/xpro3-d01/SKILL.md)，[压缩包](skills/packages/)随仓库提供。两份开发 Skill 均**禁止商用**。
 
 ## D0.1 · 一卷 36 张
 
@@ -69,7 +70,7 @@
 2. 拖入原厂 `FWUP0021.DAT`，等待文件大小和 SHA-256 校验通过。R0.2 需选择一种输出方式。点击生成，再点击「保存 ZIP」。
 3. 解压新生成的 ZIP，阅读 `使用说明.txt`。备份卡内资料，只将 `card-root` **里面的文件**复制到空白卡根目录，保留原名。不要混用两个包。完成后安全弹出卡。
 
-> **更新有风险。** 机身显示 2.00 无法区分原厂与改版，请按安装记录判断。非官方修改可能导致数据丢失、无法开机或永久损坏。请先阅读[富士风险说明](https://www.fujifilm-x.com/en-my/news/important-notice-regarding-software-modification-tools/)。
+> **先确认机身状态。** 原厂与改版都可能显示 2.00，请核对安装记录。文件校验只能确认文件一致，不能保证机身兼容、安全或可恢复。若版本不明或校验失败，请停止。请先阅读[富士关于软件修改工具的风险提示](https://www.fujifilm.com.cn/cn/zh-hans/consumer/support/digitalcameras/important_considerations)。
 
 ### R0.2 · 使用 SD 卡启动
 
@@ -92,3 +93,10 @@
 **安装任一机身版后，请勿通过 SD 卡启动其他程序。** 如需使用其他开发者的固件或 SD 卡启动文件，请先刷回富士官方 2.00。
 
 **刷回原厂固件前**，D0.1 请先选择 NORMAL。将画幅恢复为 3:2、16:9 或 1:1，照片和视频的 NN、RA 都换回原厂选项。检查前拨轮 1、2、3 和后拨轮，将「画幅比例」改回原厂功能。正常关机重开并核对。**若仍有新增功能启用，请勿刷回。**
+
+## 使用范围与权利声明
+
+- **独立项目。** X-Pro3-ModLab 与富士胶片及其关联公司无隶属或合作关系，未获官方授权、认证或背书。仓库不直接提供原厂固件或完整改版固件。用户在本地生成的文件属于非官方修改，未获富士验证。
+- **非商业用途。** 请勿出售工具、收费分发、付费代刷、捆绑销售或借此推广商业服务。开发 Skill 分别适用 [R0.2 许可](skills/xpro3-r02/LICENSE) 和 [D0.1 许可](skills/xpro3-d01/LICENSE)。
+- **尊重第三方权利。** 商标、产品名称和相关材料的权利归各自权利人。请遵守适用法律及软件许可协议。获取本项目不代表取得使用或传播第三方固件、图形或其他素材的授权。未经许可，请勿转发生成的固件或启动文件。
+- **风险与反馈。** 项目按现状提供，不保证长期稳定、后续兼容或可恢复。遇到异常请停止重复尝试，保留版本与操作记录，必要时联系专业维修人员。可通过仓库 Issues 反馈问题或提出权利异议，请勿公开上传固件、设备序列号或个人资料。本说明不排除依法应承担的责任。
