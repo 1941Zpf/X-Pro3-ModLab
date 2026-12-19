@@ -1,7 +1,7 @@
 <h1 align="center">X-Pro3-ModLab</h1>
 
 <p align="center">
-  <strong>富士 X-Pro3 多画幅拍摄</strong>
+  <strong>富士 X-Pro3 · 多画幅与 36 张胶片系统</strong>
 </p>
 
 <div align="center">
@@ -10,19 +10,41 @@
 
 </div>
 
-**下载 X-Pro3 转换交流工具 R0.2**　[GitHub 版 ZIP](https://github.com/1941Zpf/X-Pro3-ModLab/raw/refs/heads/main/converter/X-Pro3-Converter-R0.2.zip) · [Gitee 版 ZIP](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/main/converter/X-Pro3-Converter-R0.2.zip) · [中文使用说明](converter/使用说明.txt) · [SHA-256](converter/SHA256SUMS)
+## 选择你的转换交流工具
 
-> **项目声明**
->
-> 本项目不直接提供官方固件或修改版固件，仅提供转换交流工具，供研究、学习与交流使用。本项目不以任何盈利为目的。
+| 版本 | 适合怎样拍 | 可生成 | 下载与说明 |
+| --- | --- | --- | --- |
+| **D0.1** | 开机选择普通系统或胶片系统，体验一卷 36 张 | 仅机身更新包 | [GitHub ZIP](https://github.com/1941Zpf/X-Pro3-ModLab/releases/download/D0.1/X-Pro3-Converter-D0.1.zip) · [Gitee ZIP](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/D0.1/converter/X-Pro3-Converter-D0.1.zip) · [说明](converter/D0.1-使用说明.txt) |
+| **R0.2** | 保留日常操作，增加画幅、胶片模拟和拨轮设置 | SD 启动包或机身更新包 | [GitHub ZIP](https://github.com/1941Zpf/X-Pro3-ModLab/releases/download/D0.1/X-Pro3-Converter-R0.2.zip) · [Gitee ZIP](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/D0.1/converter/X-Pro3-Converter-R0.2.zip) · [说明](converter/R0.2-使用说明.txt) |
 
-我们支持使用富士原版固件。转换交流工具仅适用于 **FUJIFILM X-Pro3 原厂 2.00**。
+两个版本独立使用，均需自备 **FUJIFILM X-Pro3 原厂 2.00** 的 `FWUP0021.DAT`。选一个下载即可，无需先装 R0.2，也不能把一个版本的输出交给另一个工具。
 
-## 画幅比例与取景框线
+[GitHub 发行版](https://github.com/1941Zpf/X-Pro3-ModLab/releases) · [Gitee 发行版](https://gitee.com/Zpf1941/X-Pro3-ModLab/releases) · [文件校验值](converter/SHA256SUMS)
 
-保留原厂的 **3:2、16:9、1:1**，新增 **Xpan(65:24)、5:4、7:6、4:3**。
+> 本项目仅提供转换交流工具，供研究、学习与交流，不以任何盈利为目的。不直接提供官方固件或修改版固件。
 
-**L、M、S** 三档均可选择全部七种画幅。LCD 和电子取景器可实时预览所选画幅，光学取景器会显示对应的取景框线。
+## D0.1 · 一卷 36 张
+
+开机时，机背副屏会让你选择 **NORMAL** 或 **FILM**。上下拨动摇杆，按下摇杆或 MENU/OK 确认。约 3 秒不操作，自动进入上次选择的系统。首次默认 NORMAL。
+
+<p align="center">
+  <a href="assets/film36-selector.jpg"><img src="assets/film36-selector.jpg" width="32%" alt="机背副屏选择 NORMAL 或 FILM"></a>
+  <a href="assets/film36-counter.jpg"><img src="assets/film36-counter.jpg" width="32%" alt="副屏显示 REALA ACE，已拍 2/36"></a>
+  <a href="assets/film36-advance.jpg"><img src="assets/film36-advance.jpg" width="32%" alt="光学取景器显示请过片后再拍摄"></a><br>
+  <sub>开机选系统　·　REALA ACE，已拍 2/36　·　光学取景器内的过片提醒</sub>
+</p>
+
+- **拍摄**　FILM 只用光学取景、机械快门和单张拍摄。保留右下角电子小窗，关闭主屏和电子取景，拍完不能立即回看。
+- **过片**　等副屏张数加一，将机顶曝光补偿拨盘沿 **+3 → C** 的方向转到或经过下一个 C。若已停在 C，需再转一圈。未过片时快门锁定，再按快门会短暂提示「请过片后再拍摄」。
+- **换卷**　按 Fn3 可中途更换「胶卷」，也就是切换胶片模拟，张数接着计。Fn2 调整白平衡。副屏显示胶片类型和已拍张数。
+- **拨轮**　前拨轮切换画幅，后拨轮调节曝光补偿。
+- **回看**　正常关机或切换系统都会保留进度。第 36 张保存后自动返回 NORMAL，按回放键即可看照片。
+
+**为什么 D0.1 只提供机身版？** 关机会保存系统选择、卷内张数和过片状态。若从 SD 卡临时启动，在新增功能仍启用时关机，下次开机可能无法处理这些状态，存在无法启动或损坏机身的风险。因此 D0.1 不提供 SD 卡启动文件。安装时仍需存储卡，更新完成后即可取卡。
+
+## R0.2 与 D0.1 的普通系统
+
+**七种画幅**　保留 3:2、16:9、1:1，新增 **65:24（XPan）、5:4、7:6、4:3**。L、M、S 三档均可选。LCD 和电子取景器实时预览画幅，光学取景器显示对应框线。
 
 <p align="center">
   <a href="assets/aspect-ratio-menu.jpg"><img src="assets/aspect-ratio-menu.jpg" width="32%" alt="图像尺寸菜单中 L 档的七种画幅"></a>
@@ -31,58 +53,42 @@
   <sub>图像尺寸菜单 &nbsp; · &nbsp; LCD 实时预览 &nbsp; · &nbsp; 光学取景器框线</sub>
 </p>
 
-## 拨轮切换画幅
+**两种胶片模拟**　新增 NOSTALGIC Neg.（NN）与 REALA ACE（RA）。在列表中滚动时，即可在机背副屏预览。上图的 `2/36` 计数仅在 D0.1 的 FILM 中显示。
 
-可将「画幅比例」指定给前拨轮或后拨轮。转动拨轮时只切换画幅比例，当前图像尺寸档位保持不变。
+**拨轮切换画幅**　可将「画幅比例」指定给前拨轮或后拨轮。切换时保留当前 L、M、S 尺寸档位。
 
 <p align="center">
   <img src="assets/dial-preview.webp" width="480" alt="转动拨轮切换画幅比例时的实时取景画面">
 </p>
 
-## 胶片模拟
-
-新增 NOSTALGIC Neg.（NN）和 REALA ACE（RA）两种胶片模拟。
-
 ## 如何生成文件
 
-1. 下载上方任一 ZIP，完整解压后用桌面版 Chrome 或 Edge 打开 `X-Pro3-Converter-R0.2.html`。也可单独下载[离线网页](converter/X-Pro3-Converter-R0.2.html)后在本地打开。无需安装程序、联网或连接相机。
-2. 拖入原厂 `FWUP0021.DAT`。网页会核对文件大小和 SHA-256。即使机身显示 2.00，也请按实际安装记录区分原厂与改版。
-3. 选择下表中的一种方式，点击生成，校验通过后点击「保存 ZIP」。工具只在电脑上生成文件，不格式化或写入存储卡。
-4. 解压新生成的 ZIP，先阅读 `使用说明.txt`。备份卡内资料，使用空白卡。仅复制 `card-root` **里面的文件**到卡根目录，保留文件名。不要混用两个包。完成后安全弹出卡。
+1. 下载并完整解压所选版本的 ZIP，用桌面版 Chrome 或 Edge 打开对应的 HTML。也可单独下载 [D0.1 网页](converter/X-Pro3-Converter-D0.1.html) 或 [R0.2 网页](converter/X-Pro3-Converter-R0.2.html)。转换在电脑本地完成，无需联网或连接相机。
+2. 拖入原厂 `FWUP0021.DAT`，等待文件大小和 SHA-256 校验通过。R0.2 需选择一种输出方式。点击生成，再点击「保存 ZIP」。
+3. 解压新生成的 ZIP，阅读 `使用说明.txt`。备份卡内资料，只将 `card-root` **里面的文件**复制到空白卡根目录，保留原名。不要混用两个包。完成后安全弹出卡。
 
-| 输出方式 | 写入卡根目录的文件 | 适用情况 |
-| --- | --- | --- |
-| R0.2 · SD 卡启动 | `ffinit.bin` 与 `ffboot.bin` | 仅适用于原厂 2.00 机身，关机前请切回原厂选项 |
-| R0.2 · 机身固件更新 | `FWUP0021.DAT` | 改写机身固件，正常关机重启后保留胶片模拟、拨轮分配和画幅比例 |
+> **更新有风险。** 机身显示 2.00 无法区分原厂与改版，请按安装记录判断。非官方修改可能导致数据丢失、无法开机或永久损坏。请先阅读[富士风险说明](https://www.fujifilm-x.com/en-my/news/important-notice-regarding-software-modification-tools/)。
+>
+> 离线检查发现，R0.2 机身版在关机状态装入电池时，可能出现副屏不亮、随后无法启动的情况。D0.1 已修正这条路径。
 
-**请先了解风险。** 这是非官方工具，仓库不提供整份固件或启动文件。文件校验无法排除数据丢失、无法开机或永久损坏。请阅读[富士关于非官方修改的说明](https://www.fujifilm-x.com/en-my/news/important-notice-regarding-software-modification-tools/)。已安装 R0.2 机身固件的相机无需再次更新或使用启动卡。
+### R0.2 · 使用 SD 卡启动
 
-### 使用 SD 卡启动
-
-1. 仅用于原厂 2.00 机身。使用空白 FAT32 卡，按上表放好两个 BIN 文件。
+1. 仅用于原厂 2.00 机身。使用空白 FAT32 卡，在卡根目录放好 `ffinit.bin` 和 `ffboot.bin`。
 2. **SD 启动需要拔插电池冷启动。** 等写入完成后关机、断开 USB。[确认完全关机后再取出电池](https://fujifilm-dsc.com/en-int/manual/x-pro3/first_step/insert_battery/index.html)，将启动卡插入卡槽 1，装回电池并关好舱盖。
 3. 同时按住 **Fn1** 和**后拨轮**（向里按下），电源拨到 **ON** 即松开两键。不要按 DISP/BACK。
 
-> 注：Fn1 按键位于机身顶部右上角（从相机背面看）。
+> Fn1 按键位于机身顶部右上角（从相机背面看）。
 
 **每次关机前**都要检查菜单。若仍有新增功能启用，请先切回原厂选项，再关机。
 
-### 通过固件更新安装
+### D0.1 或 R0.2 · 通过固件更新安装
 
-**安装 R0.2 机身固件后，正常关机不影响新增设置。** 下次开机会保留胶片模拟、拨轮分配和画幅比例，无需在关机前切回原厂选项。
+1. 将新增设置切回原厂选项，备好充满电的电池。卡根目录只放本次生成的 `FWUP0021.DAT`。
+2. 关机并断开 USB，将更新卡插入卡槽 1。按住 **DISP/BACK** 开机，按 **MENU/OK** 选择 **BODY**（机身）。若型号不符或机身拒绝更新，请停止。
+3. **更新期间切勿断电、开盖、取卡或取出电池。** 按提示等待完成，再关机、取卡、正常开机。
 
-1. 先将新增设置恢复为原厂选项。备好充满电的电池，卡根目录只放本次生成的 `FWUP0021.DAT`。
-2. 关机并断开 USB，将更新卡插入卡槽 1。按住 **DISP/BACK** 开机，按 **MENU/OK** 并选择 **BODY**（机身）。若型号不符或机身拒绝更新，请停止。
-3. **更新期间切勿断电、开盖、取卡或取出电池。** 按屏幕提示等待完成，再关机、取卡、正常开机。
+正常关机后，胶片模拟、拨轮分配和画幅比例会保留，D0.1 还会记住系统和胶卷进度。**拔卡无法撤销机身更新。**
 
-**安装 R0.2 机身固件后，请勿通过 SD 卡启动其他程序。如需使用其他开发者的固件或 SD 卡启动文件，请先刷回富士官方 2.00 固件。**
+**安装任一机身版后，请勿通过 SD 卡启动其他程序。** 如需使用其他开发者的固件或 SD 卡启动文件，请先刷回富士官方 2.00。
 
-**刷回原厂固件前**，请先在机内将所有新增设置切回原厂选项。若仍有新增功能启用，请勿刷回。
-
-恢复时，请把照片画幅切回 **3:2、16:9 或 1:1**。分别检查照片和视频的胶片模拟，把 NN、RA 改回原厂选项。检查前拨轮 1、2、3 和后拨轮，把「画幅比例」改回原厂功能。刷回前请正常关机重开并核对。
-
----
-
-<p align="center">
-  <sub>仅供学习、研究与交流。支持使用富士官方正版固件。</sub>
-</p>
+**刷回原厂固件前**，D0.1 请先选择 NORMAL。将画幅恢复为 3:2、16:9 或 1:1，照片和视频的 NN、RA 都换回原厂选项。检查前拨轮 1、2、3 和后拨轮，将「画幅比例」改回原厂功能。正常关机重开并核对。**若仍有新增功能启用，请勿刷回。**
