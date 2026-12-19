@@ -21,7 +21,7 @@ Both tools require your own **original FUJIFILM X-Pro3 2.00** file, `FWUP0021.DA
 
 [GitHub Releases](https://github.com/1941Zpf/X-Pro3-ModLab/releases) · [Gitee Releases](https://gitee.com/Zpf1941/X-Pro3-ModLab/releases) · [SHA-256](../converter/SHA256SUMS)
 
-The [R0.2 multi-aspect Skill](../skills/xpro3-r02/SKILL.md) ([ZIP](https://raw.githubusercontent.com/1941Zpf/X-Pro3-ModLab/main/skills/packages/xpro3-r02.zip)) and [D0.1 film system Skill](../skills/xpro3-d01/SKILL.md) ([ZIP](https://raw.githubusercontent.com/1941Zpf/X-Pro3-ModLab/main/skills/packages/xpro3-d01.zip)) include source code and guides in Chinese for learning, discussion and research.
+The [R0.2 multi-aspect Skill](../skills/xpro3-r02/SKILL.md) ([ZIP](https://raw.githubusercontent.com/1941Zpf/X-Pro3-ModLab/refs/heads/main/skills/packages/xpro3-r02.zip)) and [D0.1 film system Skill](../skills/xpro3-d01/SKILL.md) ([ZIP](https://raw.githubusercontent.com/1941Zpf/X-Pro3-ModLab/refs/heads/main/skills/packages/xpro3-d01.zip)) provide source code and Chinese guides for **noncommercial learning, research and exchange only. Commercial use is prohibited.**
 
 > This noncommercial project provides the Conversion & Exchange Tools (转换交流工具) and development Skills for research, learning and discussion. We do not distribute official or modified firmware.
 

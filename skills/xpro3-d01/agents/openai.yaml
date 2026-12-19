@@ -1,3 +1,4 @@
+# 仅限非商业学习、研究和交流，禁止商用。见包内 LICENSE。
 interface:
   display_name: "X-Pro3 D0.1 · 胶片系统开发"
   short_description: "复现双系统选择、手动过片、计数、拍摄事务和关机恢复流程"

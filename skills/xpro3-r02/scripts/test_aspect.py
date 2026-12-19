@@ -1,3 +1,4 @@
+# 仅限非商业学习、研究和交流，禁止商用。见包内 LICENSE。
 """No sample photos or firmware required. Fixtures below are miniature marker streams."""
 from contextlib import redirect_stdout
 from io import BytesIO, StringIO

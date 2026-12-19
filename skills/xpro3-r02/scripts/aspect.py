@@ -1,3 +1,4 @@
+# 仅限非商业学习、研究和交流，禁止商用。见包内 LICENSE。
 """Aspect registry, exact integer crop and observable selection checkpoints."""
 import argparse
 from fractions import Fraction

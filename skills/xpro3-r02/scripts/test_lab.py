@@ -1,3 +1,4 @@
+# 仅限非商业学习、研究和交流，禁止商用。见包内 LICENSE。
 """Run from either skill directory with python -B scripts/test_lab.py."""
 from io import BytesIO
 from pathlib import Path

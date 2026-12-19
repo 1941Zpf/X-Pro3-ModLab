@@ -1,3 +1,4 @@
+# 仅限非商业学习、研究和交流，禁止商用。见包内 LICENSE。
 """Read-only check of two local files against a separately reviewed, fixed-length change plan."""
 import argparse
 from hashlib import sha256

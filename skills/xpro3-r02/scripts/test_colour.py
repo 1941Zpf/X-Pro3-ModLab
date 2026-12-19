@@ -1,3 +1,4 @@
+# 仅限非商业学习、研究和交流，禁止商用。见包内 LICENSE。
 """只对内存中的数学样本做回归。运行 python -B scripts/test_colour.py。"""
 
 from contextlib import redirect_stderr, redirect_stdout

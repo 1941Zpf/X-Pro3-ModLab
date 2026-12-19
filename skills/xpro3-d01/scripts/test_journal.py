@@ -1,3 +1,4 @@
+# 仅限非商业学习、研究和交流，禁止商用。见包内 LICENSE。
 """Exercise the invented format independently of any camera storage driver."""
 import struct
 import unittest

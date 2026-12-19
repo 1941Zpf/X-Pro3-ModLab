@@ -1,3 +1,4 @@
+# 仅限非商业学习、研究和交流，禁止商用。见包内 LICENSE。
 """Teaching model of a roll record. Toy tag, synthetic slots, no device input or output."""
 import argparse
 from dataclasses import asdict, dataclass

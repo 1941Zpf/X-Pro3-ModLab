@@ -1,3 +1,4 @@
+# 仅限非商业学习、研究和交流，禁止商用。见包内 LICENSE。
 """仅用合成事件。文件输入测试用内存替身，无需样本目录。"""
 
 from contextlib import redirect_stderr, redirect_stdout
