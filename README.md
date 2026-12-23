@@ -18,7 +18,7 @@
 
 ## 转换工具资源包
 
-**两个版本都需要由你自己的 AI 在本地完成最后一步 HTML 构建。** 每个包已备齐组件和构建清单。只需把对应的资源包交给个人 AI，构建时无需提供固件或个人资料。详细说明保留在构建后的离线工具内。
+**两个版本都需要由你自己的 AI 在本地完成最后一步构建，本站不提供任何完整官方固件或修改版固件，支持官方固件，仅作为交流研究学习工具。**
 
 **D0.2 · 仅支持机身更新**　资源包下载　[GitHub](https://github.com/1941Zpf/X-Pro3-ModLab/raw/refs/heads/main/converter/X-Pro3-D0.2-Resources.zip) · [Gitee](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/main/converter/X-Pro3-D0.2-Resources.zip)
 
