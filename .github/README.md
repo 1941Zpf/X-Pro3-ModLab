@@ -30,6 +30,10 @@ Seven aspect ratios, matching frame lines, command dial control, NOSTALGIC Neg. 
 
 [Resource packs](../converter/) · [SHA-256 checksums](../converter/SHA256SUMS) · [Development Skills](../skills/)
 
+## Simulator source
+
+[Source modules and synthetic tests](../simulator/README.md#english) are available for noncommercial study, research and discussion. The simulator directory contains no prebuilt application, firmware, chip dumps or vendor assets. **The simulator is incomplete and can give incorrect results. Hardware modifications carry serious risks. Never rely on a passing simulation to flash a camera.**
+
 ## Camera examples
 
 [Custom U1 LUT](../assets/d02-u1.jpg) · [Half-step highlights and shadows](../assets/d02-tone.jpg) · [In-camera RAW processing](../assets/d02-raw.jpg) · [Playback indicators](../assets/d02-playback.jpg)
