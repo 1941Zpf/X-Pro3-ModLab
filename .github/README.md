@@ -18,7 +18,7 @@
 
 ## Converter resources
 
-**Both ZIPs require your own AI assistant to assemble the final offline HTML locally.** Each archive contains all the components and a build manifest. Give your assistant only the chosen resource pack. Keep camera files and personal data private. Detailed instructions in Chinese are built into the finished tool.
+**Both versions require your own AI assistant to complete the final build step locally. We support official firmware and do not distribute complete copies of official or modified firmware. These tools are for discussion, research and study only.**
 
 **D0.2 · Camera update only** &nbsp; Download resources from [GitHub](https://github.com/1941Zpf/X-Pro3-ModLab/raw/refs/heads/main/converter/X-Pro3-D0.2-Resources.zip) · [Gitee](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/main/converter/X-Pro3-D0.2-Resources.zip)
 
