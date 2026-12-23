@@ -1,7 +1,7 @@
 <h1 align="center">X-Pro3-ModLab</h1>
 
 <p align="center">
-  <strong>FUJIFILM X-Pro3 · Seven aspect ratios and a 36-frame film system</strong>
+  <strong>FUJIFILM X-Pro3 · Custom LUTs and half-step tone controls</strong>
 </p>
 
 <div align="center">
@@ -16,89 +16,38 @@
 >
 > Modifications can corrupt photos and videos, erase data, prevent startup or recovery, permanently damage the camera and affect warranty or repair service. **Back up your files first. Do not install if you cannot accept the risk of losing data or the camera.**
 
-## Versions and repository files
+## Converter resources
 
-**D0.1 · Film system** — Choose NORMAL or FILM at startup and shoot 36 frames per roll. Camera update only. [Tool ZIP](../converter/X-Pro3-Converter-D0.1.zip) · [Guide in Chinese](../converter/D0.1-使用说明.txt)
+**Both ZIPs require your own AI assistant to assemble the final offline HTML locally.** Each archive contains all the components and a build manifest. Give your assistant only the chosen resource pack. Keep camera files and personal data private. Detailed instructions in Chinese are built into the finished tool.
 
-**R0.2 · Aspect ratios** — Keep the usual controls with additional aspect ratios, film simulations and dial assignments. Supports SD boot or a camera update. [Tool ZIP](../converter/X-Pro3-Converter-R0.2.zip) · [Guide in Chinese](../converter/R0.2-使用说明.txt)
+**D0.2 · Camera update only** &nbsp; Download resources from [GitHub](https://github.com/1941Zpf/X-Pro3-ModLab/raw/refs/heads/main/converter/X-Pro3-D0.2-Resources.zip) · [Gitee](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/main/converter/X-Pro3-D0.2-Resources.zip)
 
-The [`converter/`](../converter/) directory contains both tools, the [full instructions](../converter/使用说明.txt) and [SHA-256 checksums](../converter/SHA256SUMS). The interface and bundled guides are in Chinese. Obtain your own authorized copy of the **original FUJIFILM X-Pro3 2.00** file, `FWUP0021.DAT`, from an official source. Choose one version. D0.1 needs no prior R0.2 installation. Never combine packages or use one tool’s output as the other’s input.
+Customize a U1 LUT’s name, short label, description and color. Adjust highlights and shadows separately in half steps for stills. In-camera RAW processing also supports the four new Ricoh GR-inspired looks and three Leica-inspired looks. Playback shows the selected film simulation. FILM keeps the 36-frame counter and manual advance.
 
-The [R0.2 multi-aspect Skill](../skills/xpro3-r02/SKILL.md) and [D0.1 film system Skill](../skills/xpro3-d01/SKILL.md) include source code and Chinese guides. [ZIP archives](../skills/packages/) are in the repository. **Commercial use of either Skill is prohibited.**
+**R0.2 · SD boot or camera update** &nbsp; Download resources from [GitHub](https://github.com/1941Zpf/X-Pro3-ModLab/raw/refs/heads/main/converter/X-Pro3-R0.2-Resources.zip) · [Gitee](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/main/converter/X-Pro3-R0.2-Resources.zip)
 
-## D0.1 · A roll of 36 frames
+Seven aspect ratios, matching frame lines, command dial control, NOSTALGIC Neg. and REALA ACE. These features are also in D0.2.
 
-Choose **NORMAL** or **FILM** on the rear sub monitor. Move the focus stick up or down, then press it in or press MENU/OK. Leave it untouched for about three seconds to resume the last system. The first start defaults to NORMAL.
+[Resource packs](../converter/) · [SHA-256 checksums](../converter/SHA256SUMS) · [Development Skills](../skills/)
 
-<p align="center">
-  <a href="../assets/film36-selector.jpg"><img src="../assets/film36-selector.jpg" width="32%" alt="Choose NORMAL or FILM on the rear sub monitor"></a>
-  <a href="../assets/film36-counter.jpg"><img src="../assets/film36-counter.jpg" width="32%" alt="REALA ACE and frame count 2/36"></a>
-  <a href="../assets/film36-advance.jpg"><img src="../assets/film36-advance.jpg" width="32%" alt="Advance reminder in the optical viewfinder"></a><br>
-  <sub>Choose a system &nbsp; · &nbsp; REALA ACE, 2/36 &nbsp; · &nbsp; Advance reminder</sub>
-</p>
+## Camera examples
 
-- **Shoot** with the optical viewfinder, mechanical shutter and single-frame drive. The lower-right electronic rangefinder inset remains available. FILM disables the main LCD, full electronic viewfinder and playback.
-- **Advance** after the frame count increases. Turn the exposure compensation dial in the **+3 → C** direction until you reach or pass the next C. From C, turn a full revolution. Until then the shutter locks and pressing it briefly displays an advance reminder in the finder.
-- **Change film** with Fn3 mid-roll. This changes the film simulation and keeps the frame count. Fn2 sets white balance. The rear sub monitor shows the simulation and frames taken.
-- **Adjust** aspect ratio with the front command dial and exposure compensation with the rear command dial.
-- **Review** in NORMAL. Powering off or switching systems keeps your progress. Saving frame 36 automatically returns you to NORMAL, where you can press playback to review the roll.
-
-**Why is D0.1 a camera update only?** The system choice, frame count and advance state persist across shutdowns. With temporary SD boot, a later startup could encounter saved settings without the code to handle them. To reduce the risk of startup failure or camera damage, D0.1 omits SD boot output. A memory card is still required for installation.
-
-## R0.2 and D0.1 in NORMAL
-
-The X-Pro3 keeps its original **3:2, 16:9, and 1:1** options and adds **65:24 (XPan), 5:4, 7:6, and 4:3**.
-
-All seven ratios are available at **L, M, and S**. The LCD and electronic viewfinder (EVF) preview the selected crop. The optical viewfinder (OVF) shows matching frame lines.
+[Custom U1 LUT](../assets/d02-u1.jpg) · [Half-step highlights and shadows](../assets/d02-tone.jpg) · [In-camera RAW processing](../assets/d02-raw.jpg) · [Playback indicators](../assets/d02-playback.jpg)
 
 <p align="center">
-  <a href="../assets/aspect-ratio-menu.jpg"><img src="../assets/aspect-ratio-menu.jpg" width="32%" alt="Image size menu showing all seven ratios at size L"></a>
-  <a href="../assets/xpan-lcd.jpg"><img src="../assets/xpan-lcd.jpg" width="32%" alt="65:24 (XPan) live view on the rear LCD"></a>
-  <a href="../assets/xpan-ovf.jpg"><img src="../assets/xpan-ovf.jpg" width="32%" alt="65:24 (XPan) frame lines in the optical viewfinder"></a><br>
-  <sub>Image size menu &nbsp; · &nbsp; LCD preview &nbsp; · &nbsp; Optical viewfinder frame lines</sub>
+  <a href="../assets/film36-selector.jpg"><img src="../assets/film36-selector.jpg" width="32%" alt="System selection"></a>
+  <a href="../assets/film36-counter.jpg"><img src="../assets/film36-counter.jpg" width="32%" alt="Frame counter"></a>
+  <a href="../assets/xpan-ovf.jpg"><img src="../assets/xpan-ovf.jpg" width="32%" alt="65:24 optical frame lines"></a>
 </p>
 
-### Command dials
+[Advance reminder](../assets/film36-advance.jpg) · [Aspect ratios](../assets/aspect-ratio-menu.jpg) · [LCD preview](../assets/xpan-lcd.jpg) · [Dial animation](../assets/dial-preview.webp)
 
-Assign **Aspect Ratio** to the front or rear command dial. Turning the dial changes the aspect ratio while keeping the current image size.
+## Important precautions
 
-<p align="center">
-  <img src="../assets/dial-preview.webp" width="480" alt="Live view as the command dial switches between aspect ratios">
-</p>
+The required baseline is **X-Pro3 2.00**. Use the official FUJIFILM update to reach that version and obtain the original file from FUJIFILM. Never combine versions. The camera may still display 2.00 after modification. A matching checksum verifies file integrity only. If the installed version is uncertain or verification fails, stop. [FUJIFILM notice](https://www.fujifilm-x.com/en-my/news/important-notice-regarding-software-modification-tools/)
 
-### Film simulations
-
-The two additional film simulations are NOSTALGIC Neg. (NN) and REALA ACE (RA). Preview either on the rear sub monitor as you scroll. The 2/36 counter in the photo is exclusive to FILM in D0.1.
-
-## Generate files offline
-
-1. Extract your chosen ZIP and open the HTML file locally in desktop Chrome or Edge on Windows or macOS. You can also save the standalone [D0.1 page](../converter/X-Pro3-Converter-D0.1.html) or [R0.2 page](../converter/X-Pro3-Converter-R0.2.html).
-2. Select the original `FWUP0021.DAT` and let the tool verify its size and SHA-256. For R0.2, choose one output. Click **生成** (generate), then **保存 ZIP** (save ZIP). No camera connection or upload is required.
-3. Extract the new ZIP, read the instructions and back up your card. Copy only the **contents** of `card-root` to the root of a blank card. Keep the original filenames, never combine packages, and eject the card safely.
-
-> **Check your installation history first.** Both stock and modified firmware may display 2.00. A matching checksum verifies file integrity only. It cannot establish compatibility, safety or recoverability. Stop if you are unsure what is installed or if a check fails. Read [FUJIFILM’s notice on modification tools](https://www.fujifilm-x.com/en-my/news/important-notice-regarding-software-modification-tools/).
-
-### R0.2 · SD boot
-
-1. Use a blank FAT32 card with only `ffinit.bin` and `ffboot.bin` in its root on an X-Pro3 running stock 2.00.
-2. **SD boot requires a cold start with the battery removed and reinserted.** Wait for writes to finish, turn the camera off, and disconnect USB. [Wait until the camera is fully off before removing the battery](https://fujifilm-dsc.com/en-int/manual/x-pro3/first_step/insert_battery/index.html). Insert the card into slot 1, reinstall the battery, and close the covers.
-3. Hold **Fn1** and press the **rear command dial** inward. Turn the power switch to **ON** and immediately release both controls. Do not press DISP/BACK.
-
-> **Fn1** is on the top plate at the upper right as you look at the back of the camera.
-
-Check the menu **before every shutdown**. If any added feature is still active, switch back to an original option before turning off the camera.
-
-### D0.1 or R0.2 · Camera update
-
-1. Restore any added settings to original options. Use a fully charged battery. Put only the generated `FWUP0021.DAT` at the root of the update card.
-2. Turn the camera off and disconnect USB. Insert the card into slot 1. Hold **DISP/BACK** while turning the camera on. Press **MENU/OK** and choose **BODY**. Stop if the model is wrong or the camera rejects the update.
-3. **Never turn off the camera, open covers or remove the battery or card during the update.** Wait for the completion message, follow the prompts, turn the camera off, remove the card and restart.
-
-Film simulation, dial assignments and aspect ratio persist after normal shutdown. D0.1 also remembers the chosen system and roll progress. **Removing the card cannot undo the update.**
-
-**While either camera update is installed, do not boot programs from an SD card.** Reinstall official X-Pro3 2.00 before using another developer’s firmware or SD boot files.
-
-**Before reinstalling official firmware**, enter NORMAL if using D0.1. Select an original aspect ratio (3:2, 16:9 or 1:1). Replace NN and RA in both still and movie settings, and restore original functions for all three front dial assignments and the rear dial. Restart normally to check. **Do not restore while any added feature is active.**
+- **R0.2 SD boot** works only on a stock body. Return all settings to stock options before every shutdown.
+- **Camera update** persists after card removal. Never interrupt power during an update or start another SD program on a modified body. Before restoring stock firmware, return to NORMAL on D0.2, restore all settings and custom banks to stock options, then restart and check. Do not restore while any added setting is active.
 
 ## Use and rights
 
