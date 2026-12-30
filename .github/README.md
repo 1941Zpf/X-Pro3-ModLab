@@ -1,7 +1,7 @@
 <h1 align="center">X-Pro3-ModLab</h1>
 
 <p align="center">
-  <strong>FUJIFILM X-Pro3 · Custom LUTs and half-step tone controls</strong>
+  <strong>FUJIFILM X-Pro3 · Dual-system film-camera experience and imaging extensions</strong>
 </p>
 
 <div align="center">
@@ -22,7 +22,13 @@
 
 **D0.2 · Camera update only** &nbsp; Download resources from [GitHub](https://github.com/1941Zpf/X-Pro3-ModLab/raw/refs/heads/main/converter/X-Pro3-D0.2-Resources.zip) · [Gitee](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/main/converter/X-Pro3-D0.2-Resources.zip)
 
-Customize a U1 LUT’s name, short label, description and color. Adjust highlights and shadows separately in half steps for stills. In-camera RAW processing also supports the four new Ricoh GR-inspired looks and three Leica-inspired looks. Playback shows the selected film simulation. FILM keeps the 36-frame counter and manual advance.
+### FILM dual-system camera
+
+Switch between NORMAL and FILM; the camera remembers the last-used system. FILM works like a 36-frame roll: after frame 36 it returns automatically to NORMAL. Advance manually after every shot by turning the exposure-compensation dial like a film-advance lever. Until you advance, the shutter is locked and a brief reminder appears in the optical viewfinder. FILM is limited to the optical viewfinder, mechanical shutter and single-shot stills, with no playback after shooting. You can change the “film” mid-roll; the rear status display shows the film simulation and frame count, while the rear command dial adjusts exposure compensation.
+
+### Other D0.2 imaging features
+
+Use one custom LUT slot with a configurable name, status-display label, description and color. For stills, highlights and shadows can be adjusted independently in half steps. The four added Ricoh GR-inspired looks and three Leica-inspired looks are also available in in-camera RAW processing, with playback indicators for the selected simulation.
 
 [Resource packs](../converter/) · [SHA-256 checksums](../converter/SHA256SUMS) · [Development Skills](../skills/)
 

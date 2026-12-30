@@ -1,7 +1,7 @@
 <h1 align="center">X-Pro3-ModLab</h1>
 
 <p align="center">
-  <strong>富士 X-Pro3 · 自定义 LUT 与色调曲线半档调节</strong>
+  <strong>富士 X-Pro3 · 双系统胶片机体验与影像扩展</strong>
 </p>
 
 <div align="center">
@@ -22,7 +22,13 @@
 
 **D0.2 · 仅支持机身更新**　资源包下载　[GitHub](https://github.com/1941Zpf/X-Pro3-ModLab/raw/refs/heads/main/converter/X-Pro3-D0.2-Resources.zip) · [Gitee](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/main/converter/X-Pro3-D0.2-Resources.zip)
 
-支持自定义 LUT，可设置名称、副屏简称、介绍和配色。拍照时，高光与阴影可以分别按半档调节。新增 4 款理光 GR 风格和 3 款徕卡风格滤镜，机内 RAW 处理也能选，回放时显示对应标识。保留双系统、手动过片和每卷 36 张计数。
+### FILM 双系统胶片机
+
+在 NORMAL 与 FILM 两个系统间切换，并记住上次使用的系统。FILM 以一卷 36 张为一轮：拍满后自动返回 NORMAL；每拍一张都要把曝光补偿拨盘当作过片扳手手动过片，未过片时快门锁定，并在光学取景器内短暂提示。FILM 限定为光学取景、机械快门和单张拍摄，拍摄后不能回看；拍摄途中可更换胶卷，机背副屏显示胶片类型与已拍张数，后拨轮用于调节曝光补偿。
+
+### 其他 D0.2 影像功能
+
+可使用一个自定义 LUT 槽位，并设置名称、副屏简称、介绍和配色。静态拍摄时，高光与阴影可分别按半档调节；新增 4 款理光 GR 风格和 3 款徕卡风格滤镜，机内 RAW 处理也可选用，回放时显示对应标识。
 
 [资源包目录](converter/) · [SHA-256 校验值](converter/SHA256SUMS) · [开发资料](skills/)
 
