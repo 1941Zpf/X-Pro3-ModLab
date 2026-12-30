@@ -18,15 +18,11 @@
 
 ## Converter resources
 
-**Both versions require your own AI assistant to complete the final build step locally. We support official firmware and do not distribute complete copies of official or modified firmware. These tools are for discussion, research and study only.**
+**D-series resources require your own AI assistant to complete the final build step locally. We support official firmware and do not distribute complete copies of official or modified firmware. These tools are for discussion, research and study only.**
 
 **D0.2 · Camera update only** &nbsp; Download resources from [GitHub](https://github.com/1941Zpf/X-Pro3-ModLab/raw/refs/heads/main/converter/X-Pro3-D0.2-Resources.zip) · [Gitee](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/main/converter/X-Pro3-D0.2-Resources.zip)
 
 Customize a U1 LUT’s name, short label, description and color. Adjust highlights and shadows separately in half steps for stills. In-camera RAW processing also supports the four new Ricoh GR-inspired looks and three Leica-inspired looks. Playback shows the selected film simulation. FILM keeps the 36-frame counter and manual advance.
-
-**R0.2 · SD boot or camera update** &nbsp; Download resources from [GitHub](https://github.com/1941Zpf/X-Pro3-ModLab/raw/refs/heads/main/converter/X-Pro3-R0.2-Resources.zip) · [Gitee](https://gitee.com/Zpf1941/X-Pro3-ModLab/raw/main/converter/X-Pro3-R0.2-Resources.zip)
-
-Seven aspect ratios, matching frame lines, command dial control, NOSTALGIC Neg. and REALA ACE. These features are also in D0.2.
 
 [Resource packs](../converter/) · [SHA-256 checksums](../converter/SHA256SUMS) · [Development Skills](../skills/)
 
@@ -50,12 +46,11 @@ Seven aspect ratios, matching frame lines, command dial control, NOSTALGIC Neg. 
 
 The required baseline is **X-Pro3 2.00**. Use the official FUJIFILM update to reach that version and obtain the original file from FUJIFILM. Never combine versions. The camera may still display 2.00 after modification. A matching checksum verifies file integrity only. If the installed version is uncertain or verification fails, stop. [FUJIFILM notice](https://www.fujifilm-x.com/en-my/news/important-notice-regarding-software-modification-tools/)
 
-- **R0.2 SD boot** works only on a stock body. Return all settings to stock options before every shutdown.
 - **Camera update** persists after card removal. Never interrupt power during an update or start another SD program on a modified body. Before restoring stock firmware, return to NORMAL on D0.2, restore all settings and custom banks to stock options, then restart and check. Do not restore while any added setting is active.
 
 ## Use and rights
 
 - **Independent research.** X-Pro3-ModLab is an independent, unofficial research project. We do not directly distribute original firmware or complete modified firmware. Files generated locally with the conversion tools are unofficial. FUJIFILM has not verified their compatibility, stability or safety.
-- **Noncommercial use.** Please do not sell the tools, charge for access or installation, bundle them with products for sale, or use them to promote commercial services. The development Skills have separate [R0.2](../skills/xpro3-r02/LICENSE) and [D0.1](../skills/xpro3-d01/LICENSE) licenses.
+- **Noncommercial use.** Please do not sell the tools, charge for access or installation, bundle them with products for sale, or use them to promote commercial services. The development Skill is covered by the [D0.1 license](../skills/xpro3-d01/LICENSE).
 - **Third-party rights.** Trademarks, product names and other materials belong to their respective owners. Follow applicable laws and software licenses. Access to this project grants no rights to third-party firmware, artwork or other materials. Please do not redistribute generated firmware or boot files without permission.
 - **Risks and privacy.** The project is provided as is, with no guarantee of long-term stability, future compatibility or recovery. If something goes wrong, avoid repeated attempts, record the version and steps, and seek professional repair advice if needed. Please do not upload firmware, device serial numbers or personal information to public sites.
