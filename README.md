@@ -4,11 +4,7 @@
   <strong>富士 X-Pro3 · 双系统胶片机体验与影像扩展</strong>
 </p>
 
-<div align="center">
-
-[![English](https://img.shields.io/badge/English-343A40?style=for-the-badge)](.github/README.md) &nbsp; [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-007867?style=for-the-badge)](./README.md)
-
-</div>
+[English](.github/README.md) · [简体中文](./README.md)
 
 > **非官方研究项目 · 使用前请先阅读**
 >
@@ -35,18 +31,6 @@
 ## 模拟器核心源码
 
 [查看源码与合成测试](simulator/README.md#中文说明)　仅供非商业学习、研究与交流。这里提供部分开发模块，未提供构建好的模拟器、固件、芯片数据或原厂素材。**模拟器并不完整，结果可能有误。实机操作风险很高，不能把测试通过当作刷机依据。**
-
-## 实机示例
-
-<p align="center">
-  <a href="assets/d02-u1.jpg"><img src="assets/d02-u1.jpg" alt="自定义 LUT 与副屏简称" width="24%"></a>
-  <a href="assets/d02-tone.jpg"><img src="assets/d02-tone.jpg" alt="高光与阴影半档调节" width="24%"></a>
-  <a href="assets/d02-raw.jpg"><img src="assets/d02-raw.jpg" alt="机内 RAW 处理" width="24%"></a>
-  <a href="assets/d02-playback.jpg"><img src="assets/d02-playback.jpg" alt="回放标识" width="24%"></a>
-  <br><sub>自定义 LUT　·　半档调节　·　RAW 处理　·　回放标识</sub>
-</p>
-
-[系统选择](assets/film36-selector.jpg) · [胶卷计数](assets/film36-counter.jpg) · [过片提醒](assets/film36-advance.jpg) · [画幅菜单](assets/aspect-ratio-menu.jpg) · [LCD 预览](assets/xpan-lcd.jpg) · [光学框线](assets/xpan-ovf.jpg) · [拨轮动图](assets/dial-preview.webp)
 
 ## 重要提醒
 

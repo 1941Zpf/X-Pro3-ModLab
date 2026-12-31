@@ -4,11 +4,7 @@
   <strong>FUJIFILM X-Pro3 · Dual-system film-camera experience and imaging extensions</strong>
 </p>
 
-<div align="center">
-
-[![English](https://img.shields.io/badge/English-007867?style=for-the-badge)](./README.md) &nbsp; [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-343A40?style=for-the-badge)](../README.md)
-
-</div>
+[English](./README.md) · [简体中文](../README.md)
 
 > **Unofficial research project · Read before use**
 >
@@ -35,18 +31,6 @@ Use one custom LUT slot with a configurable name, status-display label, descript
 ## Simulator source
 
 [Source modules and synthetic tests](../simulator/README.md#english) are available for noncommercial study, research and discussion. The simulator directory contains no prebuilt application, firmware, chip dumps or vendor assets. **The simulator is incomplete and can give incorrect results. Hardware modifications carry serious risks. Never rely on a passing simulation to flash a camera.**
-
-## Camera examples
-
-[Custom U1 LUT](../assets/d02-u1.jpg) · [Half-step highlights and shadows](../assets/d02-tone.jpg) · [In-camera RAW processing](../assets/d02-raw.jpg) · [Playback indicators](../assets/d02-playback.jpg)
-
-<p align="center">
-  <a href="../assets/film36-selector.jpg"><img src="../assets/film36-selector.jpg" width="32%" alt="System selection"></a>
-  <a href="../assets/film36-counter.jpg"><img src="../assets/film36-counter.jpg" width="32%" alt="Frame counter"></a>
-  <a href="../assets/xpan-ovf.jpg"><img src="../assets/xpan-ovf.jpg" width="32%" alt="65:24 optical frame lines"></a>
-</p>
-
-[Advance reminder](../assets/film36-advance.jpg) · [Aspect ratios](../assets/aspect-ratio-menu.jpg) · [LCD preview](../assets/xpan-lcd.jpg) · [Dial animation](../assets/dial-preview.webp)
 
 ## Important precautions
 
